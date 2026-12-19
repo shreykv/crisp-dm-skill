@@ -1,6 +1,6 @@
 ---
 name: crisp-dm
-description: Run a data science, analytics or ML project through the CRISP-DM lifecycle: scoping, data understanding, prep, modeling, evaluation, deployment, with phase gates.
+description: "Run a data science, analytics or ML project through the CRISP-DM lifecycle: scoping, data understanding, prep, modeling, evaluation, deployment, with phase gates."
 ---
 
 # CRISP-DM for data projects
